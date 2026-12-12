@@ -23,13 +23,12 @@ An intelligent fraud detection system built using advanced machine learning mode
 
 ## Project Structure
 ```text
-Fraud-Detection-System/
-├── model/
-│   └── xgboost_fraud_model.json    # Trained XGBoost model weights
-├── data/
-│   └── transactions.csv            # Sample dataset
+financial-fraud-detection/
 ├── app.py                          # Streamlit application entry point
-├── requirements.txt                # Project dependencies
+├── fraud_project.ipynb             # Training and evaluation notebook
+├── best_fraud_model.pkl            # Trained model
+├── scaler.pkl                      # Fitted feature scaler
+├── model_comparison_results.csv    # Model comparison metrics
 └── README.md                       # Project documentation
 
 ```
@@ -40,15 +39,15 @@ Fraud-Detection-System/
 
 1. **Clone the repository:**
 ```bash
-git clone [https://github.com/your-username/Fraud-Detection-System.git](https://github.com/your-username/Fraud-Detection-System.git)
-cd Fraud-Detection-System
+git clone https://github.com/rawanosama14/financial-fraud-detection.git
+cd financial-fraud-detection
 
 ```
 
 
 2. **Install dependencies:**
 ```bash
-pip install -r requirements.txt
+pip install streamlit pandas numpy plotly joblib
 
 ```
 
@@ -73,4 +72,3 @@ numpy>=1.23.0
 scikit-learn>=1.1.0
 matplotlib>=3.6.0
 seaborn>=0.12.0
-
